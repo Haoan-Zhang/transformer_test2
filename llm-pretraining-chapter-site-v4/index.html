@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>安先生带您速通：大模型的预训练</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']]
+      },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">AZ</div>
+        <div>
+          <div class="brand-title">安先生带您速通</div>
+          <div class="brand-sub">大模型的预训练</div>
+        </div>
+      </div>
+
+      <div class="sidebar-intro">
+        <div class="sidebar-label">Chapter</div>
+        <div class="sidebar-meta">Transformer 预训练架构 / 编码器 / 解码器 / MoE / 主流大模型路线</div>
+      </div>
+
+      <div class="search-box">
+        <input id="searchInput" type="text" placeholder="搜索小节或关键词，例如 MoE / causal mask" />
+      </div>
+
+      <nav id="sectionNav" class="section-nav"></nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="crumb">第一章 / 大模型的预训练</div>
+          <h1 id="pageTitle">Transformer 预训练架构</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="mode-switch" role="tablist" aria-label="视图切换">
+            <button id="conceptBtn" class="mode-btn active" type="button">概念速通</button>
+            <button id="interviewBtn" class="mode-btn" type="button">面经速通</button>
+          </div>
+          <button id="qaExpandBtn" class="ghost-btn hidden" type="button">全览模式</button>
+        </div>
+      </header>
+
+      <div id="contentHost" class="content-host"></div>
+    </main>
+  </div>
+</body>
+</html>
